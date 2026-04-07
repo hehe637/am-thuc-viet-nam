@@ -1,0 +1,50 @@
+<!-- File: login.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng nhập / Đăng ký - Ẩm thực Việt Nam</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ẩm thực Việt Nam</h1>
+    <nav>
+      <a href="home.html">Trang chủ</a> |
+      <a href="login.html">Đăng nhập/Đăng ký</a>
+      <button id="themeToggle">Đổi giao diện</button>
+    </nav>
+  </header>
+  <main>
+    <section class="form-section">
+      <h2>Đăng nhập hoặc Đăng ký</h2>
+      <div class="form-container">
+        <form id="loginForm">
+          <h3>Đăng nhập</h3>
+          <label>Email hoặc tài khoản:<br>
+            <input type="text" id="email" required>
+          </label><br>
+          <label>Mật khẩu:<br>
+            <input type="password" id="password" required>
+          </label><br>
+          <button type="button" id="loginBtn">Đăng nhập</button>
+        </form>
+        <form id="registerForm">
+          <h3>Đăng ký</h3>
+          <label>Email:<br>
+            <input type="email" id="regEmail" required>
+          </label><br>
+          <label>Tên tài khoản:<br>
+            <input type="text" id="regUser" required>
+          </label><br>
+          <label>Mật khẩu:<br>
+            <input type="password" id="regPassword" required>
+          </label><br>
+          <button type="button" id="registerBtn">Đăng ký</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="scripts.js"></script>
+</body>
+</html>
